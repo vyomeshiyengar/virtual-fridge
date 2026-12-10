@@ -1,5 +1,7 @@
 # Virtual Fridge 🧊
 
+**Live:** https://virtual-fridge-bice.vercel.app
+
 Eat it before it goes bad. Click the fridge open and see everything you have, sorted by how many days it has left.
 
 Built at Supabase Builder Day, Toronto.
